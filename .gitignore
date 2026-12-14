@@ -10,4 +10,6 @@ wheels/
 .venv
 
 .idea/
-practice_puzzles.csv
+data/practice_puzzles.csv
+data/puzzles.csv
+data/sample_submission.csv
